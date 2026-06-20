@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.slidev/
+*.log
+paper_extracted.md
+*_extracted.md
+.DS_Store
+Thumbs.db
